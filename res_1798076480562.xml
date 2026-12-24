@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<MPD profiles="urn:mpeg:dash:profile:isoff-live:2011" type="dynamic" availabilityStartTime="2026-04-29T03:35:27Z" minimumUpdatePeriod="PT4.0S" minBufferTime="PT4.0S" publishTime="2026-12-24T01:41:16.558Z" timeShiftBufferDepth="PT60.0S" suggestedPresentationDelay="PT4.0S" xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:cenc="urn:mpeg:cenc:2013" xmlns:hlit-scte35="urn:hlit:scte35:2020:1" xmlns:mspr="urn:microsoft:playready" xmlns:scte35="urn:scte:scte35:2014:xml+bin" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 DASH-MPD.xsd">
+<Location>https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Sensasi)/manifest.mpd?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21</Location>
+	<Period start="P238DT21H56M32.5261171S" id="10170">
+		<AdaptationSet mimeType="video/mp4" startWithSAP="1" segmentAlignment="true" par="16:9">
+			<ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" />
+			<ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95"></ContentProtection>
+			<ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"></ContentProtection>
+			<SegmentTemplate timescale="10000000" presentationTimeOffset="206421925261171" media="$RepresentationID$_Segment-$Time$.m4v?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21" initialization="$RepresentationID$_init.m4i?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21">
+				<SegmentTimeline>
+					<S t="206427019661171" d="40000000" r="14" />
+				</SegmentTimeline>
+			</SegmentTemplate>
+			<Representation width="480" height="270" frameRate="25" codecs="avc1.428016" scanType="progressive" sar="1:1" id="1777433714588item-01item" bandwidth="500000" />
+			<Representation width="640" height="360" frameRate="25" codecs="avc1.4d4020" scanType="progressive" sar="1:1" id="1777433714588item-02item" bandwidth="1000000" />
+			<Representation width="960" height="540" frameRate="25" codecs="avc1.4d4029" scanType="progressive" sar="1:1" id="1777433714588item-03item" bandwidth="2000000" />
+			<Representation width="1280" height="720" frameRate="25" codecs="avc1.640029" scanType="progressive" sar="1:1" id="1777433714588item-04item" bandwidth="3000000" />
+			<Representation width="1920" height="1080" frameRate="25" codecs="avc1.64002a" scanType="progressive" sar="1:1" id="1777433714588item-05item" bandwidth="4000000" />
+		</AdaptationSet>
+		<AdaptationSet mimeType="audio/mp4" startWithSAP="1" lang="may" segmentAlignment="true">
+			<ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" />
+			<ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95"></ContentProtection>
+			<ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed"></ContentProtection>
+			<SegmentTemplate timescale="10000000" presentationTimeOffset="206421925261171" media="$RepresentationID$_Segment-$Time$.m4a?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21" initialization="$RepresentationID$_init.m4i?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21">
+				<SegmentTimeline>
+					<S t="206427019940837" d="40106667" />
+					<S t="206427060047504" d="39680000" />
+					<S t="206427099727504" d="40106667" />
+					<S t="206427139834171" d="40106666" />
+					<S t="206427179940837" d="40106667" />
+					<S t="206427220047504" d="39680000" />
+					<S t="206427259727504" d="40106667" />
+					<S t="206427299834171" d="40106666" />
+					<S t="206427339940837" d="40106667" />
+					<S t="206427380047504" d="39680000" />
+					<S t="206427419727504" d="40106667" />
+					<S t="206427459834171" d="40106666" />
+					<S t="206427499940837" d="40106667" />
+					<S t="206427540047504" d="39680000" />
+					<S t="206427579727504" d="40106667" />
+				</SegmentTimeline>
+			</SegmentTemplate>
+			<Representation audioSamplingRate="48000" codecs="mp4a.40.5" id="1777433714588item-06item" bandwidth="64000" />
+		</AdaptationSet>
+		<AdaptationSet mimeType="application/mp4" startWithSAP="1" lang="eng" segmentAlignment="true">
+			<Role schemeIdUri="urn:mpeg:dash:role:2011" value="subtitle" />
+			<SegmentTemplate timescale="10000000" presentationTimeOffset="206421925261171" media="$RepresentationID$_Segment-$Time$.m4s?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21" initialization="$RepresentationID$_init.m4i?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21">
+				<SegmentTimeline>
+					<S t="206427019661171" d="40000000" r="14" />
+				</SegmentTimeline>
+			</SegmentTemplate>
+			<Representation codecs="stpp" id="1777433714588item-07item" bandwidth="15000" />
+		</AdaptationSet>
+		<AdaptationSet mimeType="application/mp4" startWithSAP="1" lang="msa" segmentAlignment="true">
+			<Role schemeIdUri="urn:mpeg:dash:role:2011" value="subtitle" />
+			<SegmentTemplate timescale="10000000" presentationTimeOffset="206421925261171" media="$RepresentationID$_Segment-$Time$.m4s?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21" initialization="$RepresentationID$_init.m4i?hdntl=st=1798031515~exp=1798121515~acl=/Content/DASH/Live/channel(Sensasi)/*~id=XrTTXT7o0--NTLzJSPuaBzmX8UwLM8ihzr9e7LutwB3Xdg~hmac=be981c58b08fb17e88dabe99f52e16aa4851dcf2036eb2be45b597b669242a21">
+				<SegmentTimeline>
+					<S t="206427019661171" d="40000000" r="14" />
+				</SegmentTimeline>
+			</SegmentTemplate>
+			<Representation codecs="stpp" id="1777433714588item-08item" bandwidth="15000" />
+		</AdaptationSet>
+	</Period>
+</MPD>
